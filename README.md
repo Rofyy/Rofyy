@@ -61,16 +61,6 @@
 | Customer Churn Prediction | Customer Churn Classification | Python, Random Forest |
 | UMKM Website | Business Website Development | HTML, CSS, JavaScript |
 
----
-
-### GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=hasrfy_&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&rank_icon=github"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasrfy_&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA"/>
-</p>
-
----
 
 ### Let's Connect
 
